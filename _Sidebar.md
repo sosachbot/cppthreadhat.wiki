@@ -1,0 +1,1 @@
+[TD;LR](https://github.com/sosachbot/cppthreadhat/wiki#tldr)
