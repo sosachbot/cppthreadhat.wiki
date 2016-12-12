@@ -1,2 +1,2 @@
-#[TD;LR](https://github.com/sosachbot/cppthreadhat/wiki#tldr)
-##[Памятка нюфагу](https://github.com/sosachbot/cppthreadhat/wiki#%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BA%D0%B0-%D0%BD%D1%8E%D1%84%D0%B0%D0%B3%D1%83)
+[TD;LR](https://github.com/sosachbot/cppthreadhat/wiki#tldr)
+- [Памятка нюфагу](https://github.com/sosachbot/cppthreadhat/wiki#%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BA%D0%B0-%D0%BD%D1%8E%D1%84%D0%B0%D0%B3%D1%83)
