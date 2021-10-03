@@ -1,1 +1,1 @@
-Шапка переехала сюда -> https://github.com/sosachbot/cppthreadhat
+Шапка переехала на главную (сюда: https://github.com/sosachbot/cppthreadhat)
